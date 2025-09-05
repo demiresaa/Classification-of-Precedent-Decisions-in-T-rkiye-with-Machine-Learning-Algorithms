@@ -1,0 +1,2 @@
+Model,En İyi Parametreler,Çapraz Doğrulama Doğruluğu,F1-Score
+Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 7, 'clf__n_estimators': 250}",0.8676,0.8646345993889711

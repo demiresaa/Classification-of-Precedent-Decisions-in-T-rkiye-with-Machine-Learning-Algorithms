@@ -1,0 +1,4 @@
+Model,Doğruluk,En İyi Parametreler,Genel Doğruluk,Makro Ortalama Hassasiyet,Makro Ortalama Geri Çağırma,Makro Ortalama F1-Skoru
+Neural Network,0.806,"{'clf__alpha': 0.001, 'clf__hidden_layer_sizes': (200,)}",0.806,0.7873595575907715,0.7725049574020467,0.7787603019222145
+Random Forest,0.7968888888888889,"{'clf__max_depth': 20, 'clf__n_estimators': 300}",0.7968888888888889,0.8233031658880428,0.7201893974765313,0.7392303993572629
+

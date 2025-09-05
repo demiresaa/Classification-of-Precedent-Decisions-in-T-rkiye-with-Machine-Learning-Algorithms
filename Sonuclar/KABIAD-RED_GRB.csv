@@ -1,0 +1,2 @@
+Model,En İyi Parametreler,Doğruluk,F1-Score,Recall,Precision
+Gradient Boosting,"{'clf__learning_rate': 0.15, 'clf__max_depth': 7, 'clf__n_estimators': 270}",0.8702,0.8669542243722305,0.8702,0.8698266217662477
